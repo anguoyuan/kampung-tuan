@@ -1,0 +1,95 @@
+<scroll-view scroll-y class="page" style="height:100vh;">
+  <view class="banner imgph">榴莲季{{"\n"}}产品横幅图</view>
+
+  <view class="header">
+    <view class="row" style="gap:12rpx;margin-bottom:12rpx;">
+      <text class="chip">🌴 马来西亚直供</text>
+      <text class="chip chip-leaf">本团差 {{groupRemaining}} 盒成团</text>
+    </view>
+    <view class="title">5月榴莲季团购</view>
+    <view class="meta">5 个品种任选 · 现摘冷链空运 · 团长 张姐</view>
+    <view style="margin-top:24rpx;">
+      <view class="row-between" style="margin-bottom:8rpx;">
+        <text class="prog-label">整体进度 <text class="num strong">{{groupCur}}</text> / {{groupTgt}} 盒</text>
+        <text class="prog-deadline">截止 5月3日 22:00</text>
+      </view>
+      <progress-bar value="{{groupCur}}" max="{{groupTgt}}" />
+    </view>
+  </view>
+
+  <view class="sep"></view>
+
+  <view class="prompt">
+    <view class="h-block">
+      <text>选择品种 <text class="muted">· 可多选</text></text>
+      <text class="h-mute">点 + 选购</text>
+    </view>
+    <view class="prompt-sub">每个品种单独成团，可同时下多个</view>
+  </view>
+
+  <view class="products">
+    <view wx:for="{{products}}" wx:key="id" class="card prod {{qty[item.id] > 0 ? 'selected' : ''}}">
+      <view class="row-start">
+        <view class="imgph thumb">{{item.img}}</view>
+        <view class="flex-1">
+          <view class="row" style="gap:10rpx;">
+            <text class="name">{{item.name}}</text>
+            <text wx:if="{{item.hot}}" class="chip mini">🔥 抢手</text>
+            <text wx:if="{{item.done}}" class="chip chip-leaf mini">✓ 已成团</text>
+          </view>
+          <view class="sub">{{item.sub}}</view>
+          <view class="row-between" style="margin-top:12rpx;align-items:baseline;">
+            <price value="{{item.price}}" size="28" />
+            <text class="stat {{item.done ? 'leaf' : ''}}">
+              <block wx:if="{{item.done}}">{{item.cur}}/{{item.tgt}} ✓</block>
+              <block wx:else>{{item.cur}}/{{item.tgt}} · 还差 {{item.remaining}}</block>
+            </text>
+          </view>
+          <view style="margin-top:10rpx;">
+            <progress-bar value="{{item.cur}}" max="{{item.tgt}}" leaf="{{item.done}}" />
+          </view>
+        </view>
+      </view>
+      <view class="row-between" style="margin-top:20rpx;padding-left:4rpx;">
+        <text class="hint {{qty[item.id] > 0 ? 'on' : ''}}">
+          <block wx:if="{{qty[item.id] > 0}}">已选 {{qty[item.id]}} 盒 · ¥{{lineTotals[item.id]}}</block>
+          <block wx:else>点 + 加入</block>
+        </text>
+        <stepper value="{{qty[item.id]}}" min="0" max="5" data-id="{{item.id}}" bind:change="onQty" />
+      </view>
+    </view>
+  </view>
+
+  <view class="sep" style="margin-top:28rpx;"></view>
+
+  <view class="pickup-info">
+    <view class="h-block"><text>取货说明</text></view>
+    <view class="card pickup-card">
+      <view class="row-start">
+        <wx-icon name="pin" size="28" color="#e88a4e" />
+        <view>
+          <view class="addr">Tampines Blk 503-#03-21 张姐家门口</view>
+          <view class="addr-sub">到货后群里通知，请当天 20:00 前取走</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view style="height:160rpx;"></view>
+</scroll-view>
+
+<view class="bottom-bar">
+  <view class="row" style="gap:20rpx;align-items:center;">
+    <view class="cart-btn">
+      <wx-icon name="cart" size="40" color="#c66932" />
+      <view wx:if="{{totalItems > 0}}" class="badge num">{{totalItems}}</view>
+    </view>
+    <view class="flex-1">
+      <view class="cart-hint">{{totalItems > 0 ? '已选 ' + totalItems + ' 盒' : '还没选呢'}}</view>
+      <price value="{{totalPrice}}" size="36" />
+    </view>
+    <view class="btn {{totalItems > 0 ? 'btn-primary' : 'btn-ghost'}}" style="padding:22rpx 44rpx;font-size:28rpx;" bindtap="onCheckout">
+      {{totalItems > 0 ? '去结算' : '请选择品种'}}
+    </view>
+  </view>
+</view>

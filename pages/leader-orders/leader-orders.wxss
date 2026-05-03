@@ -1,0 +1,18 @@
+.tabs-bar {
+  padding: 16rpx 32rpx;
+  background: #fff; border-bottom: 1rpx solid var(--line);
+}
+.summary { padding: 28rpx; }
+.summary .lbl { font-size: 22rpx; color: var(--text-3); }
+.summary .main { font-size: 44rpx; font-weight: 700; color: var(--accent-leaf); margin-top: 8rpx; }
+.summary .sec { font-size: 36rpx; font-weight: 700; color: var(--text-1); margin-top: 8rpx; }
+.summary .sec.warn { color: var(--warn); }
+
+.block { margin-top: 28rpx; }
+.list { padding: 0; }
+.member { padding: 24rpx; gap: 20rpx; }
+.member .name { font-size: 26rpx; font-weight: 500; }
+.member .floor { font-size: 20rpx; color: var(--text-3); }
+.member .meta { font-size: 20rpx; color: var(--text-3); margin-top: 4rpx; }
+
+.leaf { color: var(--accent-leaf); }

@@ -1,0 +1,43 @@
+<view class="page" style="padding:28rpx;">
+  <view class="card head">
+    <view class="row-between">
+      <view>
+        <view class="t">海南红心蜜柚</view>
+        <view class="m">5月2日到货 · 截止 20:00</view>
+      </view>
+      <view style="text-align:right;">
+        <view class="num count"><text class="big leaf">{{takenCount}}</text><text class="muted"> / {{total}}</text></view>
+        <view class="lbl">已取</view>
+      </view>
+    </view>
+    <view style="margin-top:16rpx;">
+      <progress-bar value="{{takenCount}}" max="{{total}}" leaf="{{true}}" />
+    </view>
+  </view>
+
+  <view class="row" style="margin-top:28rpx;gap:12rpx;">
+    <text class="chip">未取 {{notTakenCount}}</text>
+    <text class="chip chip-leaf">已取 {{takenCount}}</text>
+    <view class="btn btn-soft btn-sm" style="margin-left:auto;">
+      <wx-icon name="megaphone" size="22" color="#c66932" /><text>提醒未取</text>
+    </view>
+  </view>
+
+  <view class="card list">
+    <view wx:for="{{list}}" wx:key="name" class="row member" style="border-bottom:{{index < list.length - 1 ? '1rpx solid var(--line)' : 'none'}};opacity:{{takenMap[item.name] ? 0.55 : 1}};">
+      <view class="avatar" style="background:{{takenMap[item.name] ? '#6ba17b' : 'var(--bg-warm)'}};color:{{takenMap[item.name] ? '#fff' : 'var(--primary-deep)'}};">{{item.shortName}}</view>
+      <view class="flex-1">
+        <view class="row" style="gap:12rpx;">
+          <text class="name {{takenMap[item.name] ? 'strike' : ''}}">{{item.name}}</text>
+          <text class="floor num">{{item.floor}}</text>
+        </view>
+        <view class="meta">
+          {{item.items}}{{takenMap[item.name] ? ' · 取走 ' + (item.time || '刚刚') : ''}}
+        </view>
+      </view>
+      <view class="btn {{takenMap[item.name] ? 'btn-soft' : 'btn-primary'}} btn-sm" style="min-width:112rpx;" data-name="{{item.name}}" bindtap="toggleTaken">
+        {{takenMap[item.name] ? '✓ 已取' : '标记取'}}
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,119 @@
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(232, 138, 78, 0.3);
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ── Durian ── */
+.logo-durian {
+  background: linear-gradient(135deg, #f5d671, #e8b942);
+}
+.durian-body {
+  width: 70%; height: 70%; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #6f9b4f, #426532);
+  position: relative;
+}
+.durian-stem {
+  position: absolute; top: -12%; left: 47%;
+  width: 6%; height: 18%;
+  background: #4a3624; border-radius: 2rpx;
+}
+.durian-stem::after {
+  content: ''; position: absolute; top: -40%; left: -150%;
+  width: 28%; height: 60%;
+  background: #6e9b4a; border-radius: 50% 50% 50% 0;
+  transform: rotate(-20deg);
+}
+.durian-spike {
+  position: absolute; width: 6rpx; height: 6rpx;
+  background: #2e4525; opacity: 0.55;
+  transform: rotate(45deg);
+  border-radius: 1rpx;
+}
+.durian-spike.s1 { top: 18%; left: 30%; }
+.durian-spike.s2 { top: 28%; left: 50%; }
+.durian-spike.s3 { top: 22%; left: 65%; }
+.durian-spike.s4 { top: 50%; left: 25%; }
+.durian-spike.s5 { top: 60%; left: 70%; }
+.durian-spike.s6 { top: 70%; left: 45%; }
+.durian-spike.s7 { top: 38%; left: 18%; }
+.durian-spike.s8 { top: 45%; left: 78%; }
+
+.durian-eye {
+  position: absolute; top: 45%;
+  width: 8%; height: 8%; background: #1a1a1a; border-radius: 50%;
+}
+.durian-eye.left { left: 28%; }
+.durian-eye.right { right: 28%; }
+.durian-mouth {
+  position: absolute; top: 58%; left: 32%;
+  width: 36%; height: 14%;
+  border: 0 solid #1a1a1a;
+  border-bottom-width: 3rpx;
+  border-radius: 0 0 50% 50%;
+}
+.durian-cheek {
+  position: absolute; top: 60%;
+  width: 12%; height: 8%;
+  background: #e6816a; opacity: 0.45; border-radius: 50%;
+}
+.durian-cheek.left { left: 14%; }
+.durian-cheek.right { right: 14%; }
+
+/* ── Rambutan ── */
+.logo-rambutan {
+  background: linear-gradient(135deg, #fde8d6, #f8d9c2);
+}
+.ram-body {
+  width: 60%; height: 60%; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #d6645a, #a83a30);
+  position: relative;
+}
+.ram-hair {
+  position: absolute; top: 50%; left: 50%;
+  width: 20%; height: 4rpx;
+  background: #a83a30; border-radius: 2rpx;
+  transform-origin: left center;
+  margin-left: 25%;
+}
+.ram-eye {
+  position: absolute; top: 35%;
+  width: 12%; height: 12%; background: #fff; border-radius: 50%;
+}
+.ram-eye.left { left: 28%; }
+.ram-eye.right { right: 28%; }
+.ram-mouth {
+  position: absolute; top: 55%; left: 30%;
+  width: 40%; height: 14%;
+  border: 0 solid #fff;
+  border-bottom-width: 3rpx;
+  border-radius: 0 0 50% 50%;
+}
+
+/* ── Bag ── */
+.logo-bag {
+  background: linear-gradient(135deg, #ed9c5c, #c66932);
+}
+.bag-handle {
+  position: absolute; top: 14%; left: 32%;
+  width: 36%; height: 18%;
+  border: 4rpx solid #fff;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0;
+}
+.bag-body {
+  position: absolute; top: 30%; left: 18%;
+  width: 64%; height: 60%;
+  background: #fff;
+  border-radius: 4rpx 4rpx 12rpx 12rpx;
+  display: flex; align-items: center; justify-content: center;
+}
+.bag-char {
+  font-size: 30rpx; font-weight: 800;
+  color: #c66932;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}

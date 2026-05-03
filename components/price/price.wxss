@@ -1,0 +1,3 @@
+.price { color: var(--primary-deep); font-weight: 700; line-height: 1; display: inline-block; }
+.price .cn { font-size: 0.7em; margin-right: 2rpx; }
+.price .fen { font-size: 0.75em; font-weight: 600; }

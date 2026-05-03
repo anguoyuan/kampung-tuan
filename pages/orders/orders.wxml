@@ -1,0 +1,41 @@
+<view class="tabs">
+  <scroll-view scroll-x class="tabs-row">
+    <view wx:for="{{tabs}}" wx:key="*this"
+          class="tab {{tab === item ? 'active' : ''}}"
+          data-t="{{item}}" bindtap="onTab">{{item}}</view>
+  </scroll-view>
+</view>
+
+<scroll-view scroll-y class="list" style="height:calc(100vh - 88rpx);">
+  <view wx:for="{{filtered}}" wx:key="no" class="card o">
+    <view class="row-between">
+      <text class="no num">订单号 {{item.shortNo}}</text>
+      <text class="status status-{{item.statusCls}}">{{item.status}}</text>
+    </view>
+    <view class="row" style="gap:20rpx;margin-top:20rpx;">
+      <view class="imgph thumb">{{item.thumb}}</view>
+      <view class="flex-1">
+        <view class="g">{{item.group}}</view>
+        <view class="d">{{item.date}}</view>
+        <view wx:if="{{item.pickup}}" class="chip chip-leaf p-chip">📦 {{item.pickup}}</view>
+      </view>
+      <view class="r">
+        <view class="qty">共 {{item.qty}} 件</view>
+        <price value="{{item.total}}" size="28" />
+      </view>
+    </view>
+    <view class="row" style="justify-content:flex-end;gap:12rpx;margin-top:20rpx;">
+      <block wx:if="{{item.status === '待付款'}}">
+        <view class="btn btn-ghost btn-sm">取消</view>
+        <view class="btn btn-primary btn-sm" bindtap="goPay">去付款</view>
+      </block>
+      <block wx:elif="{{item.status === '待取货'}}">
+        <view class="btn btn-ghost btn-sm">联系团长</view>
+        <view class="btn btn-primary btn-sm">确认取货</view>
+      </block>
+      <block wx:elif="{{item.status === '已完成'}}">
+        <view class="btn btn-ghost btn-sm">再来一单</view>
+      </block>
+    </view>
+  </view>
+</scroll-view>

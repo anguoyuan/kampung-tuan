@@ -1,0 +1,8 @@
+<!-- Custom-feel page nav bar (sits below the system nav, optional back button) -->
+<view class="nav" style="background:{{bg}};">
+  <view wx:if="{{showBack}}" class="back" bindtap="onBack">
+    <wx-icon name="back" size="36" color="{{color}}" />
+  </view>
+  <view class="title" style="color:{{color}};text-align:{{showBack ? 'center' : 'left'}};{{showBack ? 'padding-right:60rpx;' : ''}}">{{title}}</view>
+  <slot name="right" />
+</view>

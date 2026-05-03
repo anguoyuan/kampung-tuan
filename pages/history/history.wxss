@@ -1,0 +1,22 @@
+.summary { padding: 28rpx; margin-bottom: 28rpx; }
+.summary .lbl { font-size: 22rpx; color: var(--text-3); }
+.summary .amt { font-size: 48rpx; font-weight: 700; color: var(--primary-deep); margin-top: 8rpx; }
+.summary .cnt { font-size: 36rpx; font-weight: 700; }
+
+.m-name { font-size: 24rpx; font-weight: 600; }
+.m-stat { font-size: 22rpx; color: var(--text-3); }
+.mo-card { padding: 0; margin-bottom: 28rpx; }
+.mo-row {
+  display: grid;
+  grid-template-columns: 96rpx 1fr auto;
+  gap: 20rpx;
+  padding: 20rpx 24rpx;
+  align-items: center;
+}
+.thumb { width: 96rpx; height: 96rpx; }
+.mo-row .name { font-size: 24rpx; font-weight: 500; }
+.mo-row .d { font-size: 20rpx; color: var(--text-3); margin-top: 4rpx; }
+.mo-collapsed {
+  padding: 28rpx; margin-bottom: 28rpx; text-align: center;
+  font-size: 22rpx; color: var(--text-3);
+}

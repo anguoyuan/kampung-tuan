@@ -1,0 +1,32 @@
+.pickup { padding: 24rpx; margin-bottom: 24rpx; }
+.pickup .addr { font-size: 26rpx; font-weight: 600; }
+.pickup .addr-sub { font-size: 22rpx; color: var(--text-3); margin-top: 4rpx; }
+
+.items-card { padding: 0; }
+.card-head { padding: 20rpx 24rpx; border-bottom: 1rpx solid var(--line); }
+.card-head .title { font-size: 24rpx; font-weight: 600; }
+.card-head .leader { font-size: 20rpx; color: var(--text-3); }
+
+.item { padding: 20rpx; gap: 20rpx; }
+.thumb { width: 104rpx; height: 104rpx; }
+.item .name { font-size: 24rpx; font-weight: 500; }
+.item .sub { font-size: 20rpx; color: var(--text-3); margin-top: 4rpx; }
+.item .qty { font-size: 22rpx; color: var(--text-2); }
+
+.subtotal {
+  padding: 24rpx; background: var(--bg-warm);
+}
+.subtotal .lbl { font-size: 24rpx; color: var(--text-2); }
+
+.opts { padding: 0; margin-top: 24rpx; }
+.opt-row {
+  padding: 24rpx;
+  border-bottom: 1rpx solid var(--line);
+  font-size: 24rpx;
+}
+.opt-row.no-border { border-bottom: none; }
+.opt-row .val { color: var(--primary-deep); font-weight: 500; }
+.opt-row .placeholder { color: var(--text-3); font-size: 22rpx; }
+.opt-row .muted { color: var(--text-2); }
+
+.bottom-bar .lbl { font-size: 20rpx; color: var(--text-3); }

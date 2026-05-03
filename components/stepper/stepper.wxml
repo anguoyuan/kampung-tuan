@@ -1,0 +1,5 @@
+<view class="stepper">
+  <view class="btn-mini {{value <= min ? 'disabled' : ''}}" bindtap="onMinus" hover-class="hover">−</view>
+  <text class="n num">{{value}}</text>
+  <view class="btn-mini {{value >= max ? 'disabled' : ''}}" bindtap="onPlus" hover-class="hover">+</view>
+</view>

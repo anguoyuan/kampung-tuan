@@ -1,0 +1,40 @@
+<view class="page" style="padding:28rpx;">
+  <view class="card summary">
+    <view class="row-between">
+      <view>
+        <view class="lbl">累计在团购消费</view>
+        <view class="amt num">¥1,486.00</view>
+      </view>
+      <view style="text-align:right;">
+        <view class="num cnt">13</view>
+        <view class="lbl">笔订单</view>
+      </view>
+    </view>
+    <view class="hr"></view>
+    <view class="row" style="gap:24rpx;font-size:22rpx;color:var(--text-2);">
+      <text>🥩 最爱：牛肉系列 ×4</text>
+      <text>·</text>
+      <text>已取 12 / 13</text>
+    </view>
+  </view>
+
+  <block wx:for="{{months}}" wx:for-item="mo" wx:key="m">
+    <view class="row-between" style="padding:0 8rpx 16rpx;">
+      <text class="m-name">{{mo.m}}</text>
+      <text class="m-stat num">{{mo.count}} 单 · ¥{{mo.total}}</text>
+    </view>
+    <view wx:if="{{mo.list}}" class="card mo-card">
+      <view wx:for="{{mo.list}}" wx:for-item="it" wx:key="d" class="row mo-row" style="border-bottom:{{index < mo.list.length - 1 ? '1rpx solid var(--line)' : 'none'}};">
+        <view class="imgph thumb">{{it.short}}</view>
+        <view class="flex-1">
+          <view class="name">{{it.name}}</view>
+          <view class="d num">{{it.d}} · ×{{it.q}}</view>
+        </view>
+        <price value="{{it.p}}" size="24" />
+      </view>
+    </view>
+    <view wx:else class="card mo-collapsed">
+      展开查看 {{mo.count}} 笔订单 ›
+    </view>
+  </block>
+</view>

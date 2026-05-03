@@ -1,0 +1,28 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/detail/detail",
+    "pages/checkout/checkout",
+    "pages/progress/progress",
+    "pages/orders/orders",
+    "pages/pay/pay",
+    "pages/pickup/pickup",
+    "pages/history/history",
+    "pages/leader-profile/leader-profile",
+    "pages/leader-home/leader-home",
+    "pages/leader-manage/leader-manage",
+    "pages/leader-orders/leader-orders",
+    "pages/leader-place/leader-place",
+    "pages/leader-pickup/leader-pickup",
+    "pages/leader-data/leader-data"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#f1e4d2",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "甘榜团",
+    "backgroundColor": "#f8f4ec",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

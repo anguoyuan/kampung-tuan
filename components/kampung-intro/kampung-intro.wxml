@@ -1,0 +1,39 @@
+<!-- Compact intro card for the home feed -->
+<view wx:if="{{compact}}" class="card intro-compact">
+  <view class="row-start">
+    <text class="emoji">🏘️</text>
+    <view class="flex-1">
+      <view class="title">Those were the kampung days.</view>
+      <view class="body">
+        <text class="i">Kampung</text> 是马来语"村落"。在那个年代，邻居之间会<text class="b">分一碗饭、搭一把手</text>—— 我们想把这份温度带回邻里之间。
+      </view>
+    </view>
+  </view>
+</view>
+
+<!-- Full intro card -->
+<view wx:else class="card intro-full">
+  <view class="row">
+    <logo size="72" rounded="18" variant="durian" />
+    <view>
+      <view class="brand">甘榜团</view>
+      <view class="pinyin">K A M P U N G · T U Á N</view>
+    </view>
+  </view>
+  <view class="quote">
+    <view class="q-text">"Those were the kampung days."</view>
+    <view class="q-src">— Singapore Heritage</view>
+  </view>
+  <view class="p1">
+    在新加坡的集体记忆里，<text class="b">kampung（甘榜）</text>不只是一个村落 ——
+    它代表一种<text class="b dark">邻里守望相助</text>的生活方式。
+  </view>
+  <view class="p1">
+    那时的日子简单而温暖：邻居会随手分一碗饭、递一把伞、帮看一会儿孩子。
+    没人是孤岛，整条村就是一个大家庭。
+  </view>
+  <view class="closing">
+    🥭 楼上楼下喊一声就能凑齐一团榴莲、一锅卤味。{{"\n"}}
+    <text class="b">这就是我们想找回的 Kampung Spirit。</text>
+  </view>
+</view>

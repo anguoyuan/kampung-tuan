@@ -1,0 +1,33 @@
+.tabs {
+  background: #fff;
+  border-bottom: 1rpx solid var(--line);
+  padding: 16rpx 24rpx;
+}
+.tabs-row { white-space: nowrap; }
+.tab {
+  display: inline-block;
+  padding: 12rpx 20rpx;
+  border-radius: 999rpx;
+  font-size: 24rpx;
+  color: var(--text-2);
+  margin-right: 8rpx;
+}
+.tab.active {
+  background: var(--primary-soft); color: var(--primary-deep);
+  font-weight: 600;
+}
+.list { padding: 24rpx; display: flex; flex-direction: column; gap: 20rpx; }
+.o { padding: 24rpx; }
+.no { font-size: 20rpx; color: var(--text-3); }
+.status { font-size: 22rpx; font-weight: 600; }
+.status-warn { color: var(--warn); }
+.status-pickup { color: var(--primary-deep); }
+.status-done { color: var(--text-3); }
+.status-paid { color: var(--text-1); }
+
+.thumb { width: 96rpx; height: 96rpx; }
+.g { font-size: 26rpx; font-weight: 500; }
+.d { font-size: 20rpx; color: var(--text-3); margin-top: 4rpx; }
+.p-chip { margin-top: 8rpx; font-size: 20rpx; }
+.r { text-align: right; }
+.r .qty { font-size: 20rpx; color: var(--text-3); }

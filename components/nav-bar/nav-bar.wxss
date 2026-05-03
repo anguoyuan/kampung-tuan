@@ -1,0 +1,11 @@
+.nav {
+  height: 88rpx;
+  display: flex;
+  align-items: center;
+  padding: 0 32rpx;
+  gap: 16rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+}
+.back { width: 44rpx; height: 44rpx; display: flex; align-items: center; justify-content: center; margin-left: -8rpx; }
+.title { flex: 1; }

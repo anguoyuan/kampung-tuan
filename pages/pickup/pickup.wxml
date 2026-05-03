@@ -1,0 +1,56 @@
+<scroll-view scroll-y class="page" style="height:100vh;padding:28rpx;padding-bottom:200rpx;">
+  <view class="card hero">
+    <view class="badge">
+      <wx-icon name="box" size="56" color="#6ba17b" />
+    </view>
+    <view class="title">商品已到货，请及时取走 🎉</view>
+    <view class="meta">张姐家门口 · 请于今天 20:00 前取走</view>
+  </view>
+
+  <view class="card info">
+    <view class="h-block"><text>取货信息</text></view>
+    <view class="row-start info-row" style="margin-top:20rpx;">
+      <wx-icon name="pin" size="32" color="#e88a4e" />
+      <view class="flex-1">
+        <view class="addr">Tampines Blk 503-#03-21 张姐家门口</view>
+        <view class="addr-sub">Tampines Blk 503 · #03-21</view>
+      </view>
+      <view class="btn btn-soft btn-sm">导航</view>
+    </view>
+    <view class="hr"></view>
+    <view class="row-start info-row">
+      <wx-icon name="clock" size="32" color="#e88a4e" />
+      <view class="flex-1">
+        <view class="addr">今天 16:00 - 20:00</view>
+        <view class="addr-sub">过时未取请联系团长</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card items">
+    <view class="h-block"><text>本次取货 <text class="muted">2 件</text></text></view>
+    <view style="margin-top:16rpx;">
+      <view wx:for="{{items}}" wx:key="name" class="row-between item-row">
+        <view class="row" style="gap:16rpx;">
+          <view class="imgph thumb">{{item.short}}</view>
+          <view>
+            <view class="name">{{item.name}}</view>
+            <view class="qty">×{{item.q}}</view>
+          </view>
+        </view>
+        <price value="{{item.p}}" size="24" />
+      </view>
+    </view>
+    <view class="code">取货码 <text class="num">3 4 0 7</text></view>
+  </view>
+</scroll-view>
+
+<view class="bottom-bar">
+  <view class="row" style="gap:16rpx;">
+    <view class="btn btn-ghost" style="flex:1;padding:24rpx;">
+      <wx-icon name="phone" size="28" color="#6d6356" />
+      <text>联系团长</text>
+    </view>
+    <view class="btn btn-primary" style="flex:2;padding:24rpx;">已取货</view>
+  </view>
+</view>

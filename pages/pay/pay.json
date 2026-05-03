@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "转账付款",
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon"
+  }
+}

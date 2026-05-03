@@ -1,0 +1,68 @@
+<view class="page" style="padding:28rpx;">
+  <view class="card month">
+    <view class="row-between">
+      <view>
+        <view class="lbl">本月营收</view>
+        <view class="rev num"><text class="cn">¥</text>18,432</view>
+        <view class="trend">↗ 较上月 +23%</view>
+      </view>
+      <view style="text-align:right;">
+        <view class="lbl">预估利润</view>
+        <view class="profit num">¥2,786</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="row mini-kpis" style="gap:16rpx;margin-top:24rpx;">
+    <view class="kpi" style="flex:1;background:#fff;box-shadow:var(--sh-1);">
+      <text class="v">28</text><text class="l">本月开团</text>
+    </view>
+    <view class="kpi" style="flex:1;background:#fff;box-shadow:var(--sh-1);">
+      <text class="v">87%</text><text class="l">成团率</text>
+    </view>
+    <view class="kpi" style="flex:1;background:#fff;box-shadow:var(--sh-1);">
+      <text class="v">62</text><text class="l">活跃邻居</text>
+    </view>
+  </view>
+
+  <view class="card chart">
+    <view class="row-between" style="margin-bottom:24rpx;">
+      <text class="title">近 7 天营收</text>
+      <text class="chip chip-gray">近 30 天 ›</text>
+    </view>
+    <view class="bars">
+      <view wx:for="{{week}}" wx:key="i" class="bar-col">
+        <text class="bar-v num">{{item.v}}</text>
+        <view class="bar {{item.last ? 'last' : ''}}" style="height:{{item.h}}rpx;"></view>
+        <text class="bar-l {{item.last ? 'last' : ''}}">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card cats">
+    <view class="title" style="margin-bottom:20rpx;">品类占比</view>
+    <view class="stacked">
+      <view wx:for="{{cats}}" wx:key="n" class="seg" style="flex:{{item.v}};background:{{item.c}};"></view>
+    </view>
+    <view wx:for="{{cats}}" wx:key="n" class="row-between cat-row">
+      <view class="row" style="gap:16rpx;">
+        <view class="dot" style="background:{{item.c}};"></view>
+        <text class="cat-n">{{item.n}}</text>
+      </view>
+      <text class="num cat-v">{{item.v}}%</text>
+    </view>
+  </view>
+
+  <view class="card top-list">
+    <view class="title" style="margin-bottom:20rpx;">本月活跃邻居 Top 5</view>
+    <view wx:for="{{top}}" wx:key="n" class="row top-row">
+      <text class="rank num {{index < 3 ? 'hi' : ''}}">{{index + 1}}</text>
+      <view class="avatar">{{item.shortName}}</view>
+      <view class="flex-1">
+        <view class="t-n">{{item.n}} <text class="t-f num">{{item.f}}</text></view>
+        <view class="t-c">{{item.c}} 单</view>
+      </view>
+      <price value="{{item.t}}" size="24" />
+    </view>
+  </view>
+</view>

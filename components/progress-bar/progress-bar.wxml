@@ -1,0 +1,3 @@
+<view class="progress {{leaf ? 'leaf' : ''}}">
+  <view class="bar" style="width:{{pct}}%;"></view>
+</view>

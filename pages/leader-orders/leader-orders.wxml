@@ -1,0 +1,58 @@
+<view class="tabs-bar">
+  <view class="pills">
+    <text class="p {{tab === '订单' ? 'active' : ''}}" data-t="订单" bindtap="onTab">订单总览 · 12</text>
+    <text class="p {{tab === '收款' ? 'active' : ''}}" data-t="收款" bindtap="onTab">收款统计 · {{summaryUnpaidLabel}}</text>
+  </view>
+</view>
+
+<scroll-view scroll-y class="page" style="height:calc(100vh - 96rpx);padding:28rpx;">
+  <view class="card summary">
+    <view class="row-between">
+      <view>
+        <view class="lbl">{{tab === '收款' ? '已到账金额' : '订单总额'}}</view>
+        <view class="num main">¥{{tab === '收款' ? totalPaidStr : totalAllStr}}</view>
+      </view>
+      <view style="text-align:right;">
+        <view class="lbl">{{tab === '收款' ? '待收款' : '商品份数'}}</view>
+        <view class="num sec {{tab === '收款' ? 'warn' : ''}}">{{tab === '收款' ? '¥' + totalUnpaidStr : totalQty + ' 份'}}</view>
+      </view>
+    </view>
+    <view style="margin-top:16rpx;">
+      <progress-bar value="{{paidCount}}" max="{{totalCount}}" leaf="{{true}}" />
+      <view class="row-between" style="margin-top:8rpx;font-size:20rpx;color:var(--text-3);">
+        <text>已付 <text class="num leaf">{{paidCount}}</text> / {{totalCount}}</text>
+        <text class="num">{{paidPct}}%</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="block">
+    <view class="h-block" style="margin-bottom:16rpx;">
+      <text>{{tab === '订单' ? '订单列表' : '收款明细'}}</text>
+      <text class="h-mute">按时间 ⇅</text>
+    </view>
+    <view class="card list">
+      <view wx:for="{{members}}" wx:key="name" class="row member" style="border-bottom:{{index < members.length - 1 ? '1rpx solid var(--line)' : 'none'}};">
+        <view class="avatar" style="background:{{paidMap[item.name] ? '#6ba17b' : '#968b7c'}};color:#fff;">{{item.shortName}}</view>
+        <view class="flex-1">
+          <view class="row" style="gap:12rpx;">
+            <text class="name">{{item.name}}</text>
+            <text class="floor num">{{item.floor}}</text>
+          </view>
+          <view class="meta num">×{{item.q}} · {{item.time}}</view>
+        </view>
+        <view style="text-align:right;">
+          <price value="{{item.tot}}" size="26" />
+        </view>
+        <view wx:if="{{tab === '收款'}}" class="btn {{paidMap[item.name] ? 'btn-soft' : 'btn-primary'}} btn-sm" data-name="{{item.name}}" catchtap="togglePaid" style="min-width:112rpx;">
+          {{paidMap[item.name] ? '✓ 已付' : '标记'}}
+        </view>
+      </view>
+    </view>
+
+    <view wx:if="{{tab === '收款' && unpaidCount > 0}}" class="btn btn-soft btn-block" style="margin-top:24rpx;font-size:26rpx;">
+      <wx-icon name="megaphone" size="28" color="#c66932" />
+      <text>一键催收 ({{unpaidCount}} 位)</text>
+    </view>
+  </view>
+</scroll-view>

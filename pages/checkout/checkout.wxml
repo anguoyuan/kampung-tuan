@@ -1,0 +1,65 @@
+<scroll-view scroll-y class="page" style="height:100vh;padding:28rpx;padding-bottom:200rpx;">
+  <view class="card pickup">
+    <view class="row-start">
+      <wx-icon name="pin" size="32" color="#e88a4e" />
+      <view class="flex-1">
+        <view class="addr">Tampines Blk 503 · 张姐家门口</view>
+        <view class="addr-sub">王阿姨 · A301 · 138****6543</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card items-card">
+    <view class="card-head">
+      <view class="row-between">
+        <text class="title">5月榴莲季团购</text>
+        <text class="leader">团长 张姐</text>
+      </view>
+    </view>
+    <view wx:for="{{items}}" wx:key="id" class="row item" style="border-bottom:{{index < items.length - 1 ? '1rpx solid var(--line)' : 'none'}};">
+      <view class="imgph thumb">{{item.img}}</view>
+      <view class="flex-1">
+        <view class="name">{{item.name}}</view>
+        <view class="sub">{{item.sub}}</view>
+        <view class="row-between" style="margin-top:12rpx;align-items:baseline;">
+          <price value="{{item.price}}" size="24" />
+          <text class="qty num">×{{item.q}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="row-between subtotal">
+      <text class="lbl">商品 {{itemCount}} 件</text>
+      <price value="{{subtotal}}" size="28" />
+    </view>
+  </view>
+
+  <view class="card opts">
+    <view class="row-between opt-row">
+      <text>付款方式</text>
+      <text class="val">微信转账给团长 ›</text>
+    </view>
+    <view class="row-between opt-row">
+      <text>留言（选填）</text>
+      <text class="placeholder">例：晚上 7 点后取</text>
+    </view>
+    <view class="row-between opt-row no-border">
+      <text>取货时间</text>
+      <text class="muted">到货当天 16:00-20:00</text>
+    </view>
+  </view>
+
+  <view class="notice" style="margin-top:24rpx;">
+    <wx-icon name="bell" size="28" color="#6e5b30" />
+    <text>下单后请尽快转账给团长，未付款订单 24 小时后自动取消</text>
+  </view>
+</scroll-view>
+
+<view class="bottom-bar">
+  <view class="row" style="gap:16rpx;align-items:center;">
+    <view class="flex-1">
+      <view class="lbl">合计</view>
+      <price value="{{subtotal}}" size="40" />
+    </view>
+    <view class="btn btn-primary" style="padding:24rpx 48rpx;font-size:28rpx;" bindtap="onSubmit">提交订单 · 去付款</view>
+  </view>
+</view>

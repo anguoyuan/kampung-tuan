@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "榴莲季 · 参团",
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon",
+    "progress-bar": "/components/progress-bar/progress-bar",
+    "price": "/components/price/price",
+    "stepper": "/components/stepper/stepper"
+  }
+}

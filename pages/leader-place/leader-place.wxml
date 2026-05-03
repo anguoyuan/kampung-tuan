@@ -1,0 +1,73 @@
+<scroll-view scroll-y class="page" style="height:100vh;padding:28rpx;padding-bottom:200rpx;">
+  <view class="notice success" style="margin-bottom:28rpx;">
+    <wx-icon name="check" size="28" color="#3f7a4d" />
+    <text>已成团！系统已汇总订单，请核对后发给商家。</text>
+  </view>
+
+  <view class="card head">
+    <view class="row-between">
+      <view>
+        <view class="t">海南红心蜜柚</view>
+        <view class="m">共 <text class="num strong">14</text> 位邻居参团</view>
+      </view>
+      <text class="chip chip-leaf">✓ 已成团</text>
+    </view>
+  </view>
+
+  <view class="card items-card">
+    <view class="card-head">
+      <view class="h-block"><text>需向商家下单数量</text></view>
+    </view>
+    <view wx:for="{{items}}" wx:key="name" class="row item" style="border-bottom:{{index < items.length - 1 ? '1rpx solid var(--line)' : 'none'}};">
+      <view class="imgph thumb">蜜柚</view>
+      <view class="flex-1">
+        <view class="i-n">{{item.name}}</view>
+        <view class="i-s">{{item.sub}} · 进货 ¥{{item.p}}/个</view>
+      </view>
+      <view style="text-align:right;">
+        <view class="i-q num">×{{item.q}}</view>
+      </view>
+    </view>
+    <view class="row-between subtotal">
+      <text class="lbl">合计进货金额</text>
+      <price value="{{purchaseTotal}}" size="32" />
+    </view>
+  </view>
+
+  <view class="card vendor">
+    <view class="h-block" style="margin-bottom:20rpx;"><text>商家信息</text></view>
+    <view class="row-between row-i">
+      <text class="l">商家</text>
+      <text class="v">琼海老张果园</text>
+    </view>
+    <view class="row-between row-i">
+      <text class="l">联系电话</text>
+      <text class="v num">138-0098-7654</text>
+    </view>
+    <view class="row-between row-i">
+      <text class="l">预计送达</text>
+      <text class="v">明天下午（5月2日）</text>
+    </view>
+  </view>
+
+  <view class="card profit">
+    <view class="row-between">
+      <view>
+        <view class="lbl">预估利润</view>
+        <view class="num val">¥{{profit}}</view>
+      </view>
+      <view class="formula">
+        收款 ¥372 - 进货 ¥{{purchaseTotal}}{{'\n'}}- 配送 ¥0
+      </view>
+    </view>
+  </view>
+</scroll-view>
+
+<view class="bottom-bar">
+  <view class="row" style="gap:16rpx;">
+    <view class="btn btn-ghost" style="flex:1;padding:24rpx;">导出订单</view>
+    <view class="btn btn-primary" style="flex:2;padding:24rpx;">
+      <wx-icon name="phone" size="28" color="#fff" /><text>发送给商家</text>
+    </view>
+  </view>
+</view>

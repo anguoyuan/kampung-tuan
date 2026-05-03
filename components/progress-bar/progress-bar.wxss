@@ -1,0 +1,15 @@
+.progress {
+  height: 12rpx;
+  background: var(--bg-warm);
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, #e88a4e, #f0a868);
+  border-radius: 999rpx;
+  transition: width 0.3s;
+}
+.progress.leaf .bar {
+  background: linear-gradient(90deg, #6ba17b, #88b894);
+}

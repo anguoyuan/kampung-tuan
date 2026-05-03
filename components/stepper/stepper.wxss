@@ -1,0 +1,28 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-soft);
+  border-radius: 999rpx;
+  padding: 4rpx;
+}
+.btn-mini {
+  width: 48rpx; height: 48rpx;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--text-1);
+  font-size: 28rpx;
+  line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--sh-1);
+  font-weight: 600;
+}
+.btn-mini.disabled {
+  color: var(--text-3); background: transparent; box-shadow: none;
+}
+.btn-mini.hover { transform: scale(0.93); }
+.n {
+  min-width: 56rpx;
+  text-align: center;
+  font-weight: 600;
+  font-size: 26rpx;
+}

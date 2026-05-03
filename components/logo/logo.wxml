@@ -1,0 +1,40 @@
+<!-- 甘榜团 app logo — three variants -->
+<view class="logo logo-{{variant}}" style="width:{{size}}rpx;height:{{size}}rpx;border-radius:{{rounded}}rpx;">
+  <!-- durian: warm yellow bg, green spiky body, smile face -->
+  <block wx:if="{{variant === 'durian'}}">
+    <view class="durian-body">
+      <view class="durian-stem"></view>
+      <view class="durian-spike s1"></view>
+      <view class="durian-spike s2"></view>
+      <view class="durian-spike s3"></view>
+      <view class="durian-spike s4"></view>
+      <view class="durian-spike s5"></view>
+      <view class="durian-spike s6"></view>
+      <view class="durian-spike s7"></view>
+      <view class="durian-spike s8"></view>
+      <view class="durian-eye left"></view>
+      <view class="durian-eye right"></view>
+      <view class="durian-mouth"></view>
+      <view class="durian-cheek left"></view>
+      <view class="durian-cheek right"></view>
+    </view>
+  </block>
+
+  <!-- rambutan: red fuzzy ball -->
+  <block wx:elif="{{variant === 'rambutan'}}">
+    <view class="ram-body">
+      <view class="ram-hair" wx:for="{{16}}" wx:key="*this" style="transform:rotate({{index * 22.5}}deg);"></view>
+      <view class="ram-eye left"></view>
+      <view class="ram-eye right"></view>
+      <view class="ram-mouth"></view>
+    </view>
+  </block>
+
+  <!-- bag: orange bag with 甘 character -->
+  <block wx:else>
+    <view class="bag-handle"></view>
+    <view class="bag-body">
+      <text class="bag-char">甘</text>
+    </view>
+  </block>
+</view>

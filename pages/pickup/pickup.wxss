@@ -1,0 +1,31 @@
+.hero {
+  padding: 28rpx;
+  background: linear-gradient(135deg, #dce8d8, #f1e4d2);
+  text-align: center;
+}
+.badge {
+  width: 112rpx; height: 112rpx; border-radius: 56rpx;
+  background: #fff; margin: 0 auto;
+  display: flex; align-items: center; justify-content: center;
+}
+.hero .title { font-size: 32rpx; font-weight: 700; margin-top: 20rpx; }
+.hero .meta { font-size: 22rpx; color: var(--text-2); margin-top: 8rpx; }
+
+.info { padding: 24rpx; margin-top: 24rpx; }
+.info-row { padding: 4rpx 0; }
+.addr { font-size: 26rpx; font-weight: 600; }
+.addr-sub { font-size: 22rpx; color: var(--text-3); margin-top: 4rpx; }
+
+.items { padding: 24rpx; margin-top: 24rpx; }
+.h-block .muted { color: var(--text-3); font-weight: 500; }
+.thumb { width: 72rpx; height: 72rpx; }
+.item-row { padding: 16rpx 0; border-bottom: 1rpx solid var(--line); }
+.item-row:last-child { border-bottom: none; }
+.item-row .name { font-size: 24rpx; font-weight: 500; }
+.item-row .qty { font-size: 20rpx; color: var(--text-3); }
+.code {
+  text-align: center;
+  font-size: 22rpx; color: var(--text-3);
+  margin-top: 20rpx;
+}
+.code .num { font-size: 36rpx; font-weight: 700; color: var(--text-1); letter-spacing: 8rpx; }

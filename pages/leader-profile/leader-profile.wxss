@@ -1,0 +1,51 @@
+.hero-bg {
+  background: linear-gradient(180deg, #fad7b8, #f8f4ec);
+  padding: 28rpx 32rpx 36rpx;
+}
+.hero { padding: 32rpx; }
+.big-avatar {
+  width: 120rpx; height: 120rpx; border-radius: 50%;
+  background: var(--primary); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 48rpx; font-weight: 700;
+  box-shadow: 0 0 0 6rpx var(--bg-warm);
+  flex-shrink: 0;
+}
+.name { font-size: 34rpx; font-weight: 700; }
+.chip.mini { font-size: 18rpx; padding: 2rpx 12rpx; }
+.loc { font-size: 22rpx; color: var(--text-2); margin-top: 4rpx; }
+.meta { gap: 20rpx; margin-top: 12rpx; font-size: 20rpx; color: var(--text-2); }
+.quote {
+  font-size: 24rpx; color: var(--text-2); line-height: 1.6;
+  padding: 20rpx 24rpx; background: var(--bg-warm); border-radius: 20rpx;
+  margin-top: 24rpx;
+}
+.quote .b { color: var(--text-1); font-weight: 600; }
+
+.kpis {
+  padding: 0 32rpx; gap: 16rpx;
+  margin-top: -20rpx;
+}
+
+.block { padding: 32rpx 32rpx 0; }
+.reviews { display: flex; flex-direction: column; gap: 16rpx; margin-top: 20rpx; }
+.r { padding: 20rpx; }
+.rn { font-size: 22rpx; font-weight: 500; }
+.stars { font-size: 20rpx; color: var(--gold); }
+.rt { font-size: 22rpx; color: var(--text-2); margin-top: 8rpx; line-height: 1.5; }
+
+.recruit-block { padding: 40rpx 32rpx 60rpx; }
+.recruit {
+  padding: 28rpx;
+  background: #faf3e0;
+  box-shadow: none;
+  border: 2rpx dashed var(--line-strong);
+}
+.ri {
+  width: 72rpx; height: 72rpx; border-radius: 36rpx;
+  background: #fff;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.rt-title { font-size: 26rpx; font-weight: 600; }
+.rt-body { font-size: 22rpx; color: var(--text-2); margin-top: 8rpx; line-height: 1.5; }

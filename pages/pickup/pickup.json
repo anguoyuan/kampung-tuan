@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "取货通知",
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon",
+    "price": "/components/price/price"
+  }
+}

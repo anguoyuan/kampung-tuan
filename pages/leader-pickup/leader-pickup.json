@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "取货管理",
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon",
+    "progress-bar": "/components/progress-bar/progress-bar"
+  }
+}

@@ -1,0 +1,234 @@
+/* 甘榜团 design tokens — warm community style
+   oklch values from prototype converted to hex/rgb for WeChat compatibility */
+
+page {
+  --bg-page: #f8f4ec;
+  --bg-card: #ffffff;
+  --bg-soft: #f1ebe0;
+  --bg-warm: #f1e4d2;
+  --line: #e0d8c8;
+  --line-strong: #c0b6a3;
+
+  --text-1: #3d352a;
+  --text-2: #6d6356;
+  --text-3: #968b7c;
+
+  --primary: #e88a4e;
+  --primary-deep: #c66932;
+  --primary-soft: #f8e2cc;
+
+  --accent-leaf: #6ba17b;
+  --accent-leaf-soft: #dce8d8;
+
+  --warn: #e87850;
+  --gold: #d8b052;
+
+  --r-sm: 8rpx;
+  --r-md: 14rpx;
+  --r-lg: 20rpx;
+  --r-xl: 28rpx;
+  --r-pill: 999rpx;
+
+  --sh-1: 0 1rpx 4rpx rgba(80, 50, 20, 0.06), 0 4rpx 16rpx rgba(80, 50, 20, 0.04);
+  --sh-2: 0 8rpx 32rpx rgba(80, 50, 20, 0.08);
+
+  background: var(--bg-page);
+  color: var(--text-1);
+  font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 26rpx;
+  line-height: 1.45;
+  min-height: 100vh;
+}
+
+view, text, button, input, textarea, scroll-view {
+  box-sizing: border-box;
+}
+
+/* Layout */
+.col { display: flex; flex-direction: column; }
+.row { display: flex; align-items: center; gap: 16rpx; }
+.row-between { display: flex; align-items: center; justify-content: space-between; gap: 16rpx; }
+.row-start { display: flex; align-items: flex-start; gap: 16rpx; }
+.flex-1 { flex: 1; min-width: 0; }
+.shrink-0 { flex-shrink: 0; }
+
+/* Buttons */
+.btn {
+  border: none;
+  font-family: inherit;
+  font-size: 26rpx;
+  font-weight: 600;
+  border-radius: var(--r-pill);
+  padding: 18rpx 32rpx;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rpx;
+  line-height: 1;
+}
+.btn::after { border: none; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:active { background: var(--primary-deep); }
+.btn-soft { background: var(--primary-soft); color: var(--primary-deep); }
+.btn-ghost { background: transparent; color: var(--text-2); border: 1rpx solid var(--line-strong); }
+.btn-block { width: 100%; padding: 24rpx; font-size: 28rpx; border-radius: 28rpx; }
+.btn-sm { padding: 10rpx 20rpx; font-size: 22rpx; }
+.btn[disabled] { opacity: 0.7; }
+
+/* Chip */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6rpx;
+  font-size: 22rpx;
+  padding: 6rpx 16rpx;
+  border-radius: var(--r-pill);
+  background: var(--bg-warm);
+  color: var(--primary-deep);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.chip-leaf { background: var(--accent-leaf-soft); color: var(--accent-leaf); }
+.chip-gray { background: var(--bg-soft); color: var(--text-2); }
+.chip-warn { background: #f9e3d8; color: var(--warn); }
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-1);
+}
+
+/* Notice */
+.notice {
+  background: #faf0d8;
+  border: 1rpx solid #e8d8a8;
+  color: #6e5b30;
+  font-size: 22rpx;
+  padding: 16rpx 20rpx;
+  border-radius: var(--r-sm);
+  display: flex;
+  gap: 12rpx;
+  align-items: flex-start;
+}
+.notice.success {
+  background: var(--accent-leaf-soft);
+  border-color: #b3d6b8;
+  color: #3f7a4d;
+}
+
+/* Headings */
+.h-block {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: var(--text-1);
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.h-mute {
+  font-size: 22rpx;
+  color: var(--text-3);
+  font-weight: 500;
+}
+
+/* Avatar */
+.avatar {
+  width: 56rpx; height: 56rpx;
+  border-radius: 50%;
+  background: var(--bg-warm);
+  color: var(--primary-deep);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22rpx;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Divider */
+.hr { height: 1rpx; background: var(--line); margin: 16rpx 0; border: 0; }
+
+/* Number font */
+.num { font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; }
+
+/* Currency */
+.price { color: var(--primary-deep); font-weight: 700; }
+.price .cn { font-size: 0.7em; margin-right: 2rpx; }
+.price .fen { font-size: 0.75em; font-weight: 600; }
+
+/* Pills */
+.pills { display: inline-flex; gap: 6rpx; padding: 6rpx; background: var(--bg-soft); border-radius: var(--r-pill); }
+.pills .p { padding: 10rpx 24rpx; border-radius: var(--r-pill); font-size: 22rpx; color: var(--text-2); }
+.pills .p.active { background: #fff; color: var(--text-1); font-weight: 600; box-shadow: var(--sh-1); }
+
+/* KPI */
+.kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+  padding: 20rpx 24rpx;
+  border-radius: var(--r-md);
+  background: var(--bg-warm);
+}
+.kpi .v { font-size: 36rpx; font-weight: 700; color: var(--text-1); }
+.kpi .l { font-size: 20rpx; color: var(--text-2); }
+
+/* Image placeholder */
+.imgph {
+  background:
+    repeating-linear-gradient(45deg, #f1e4d2, #f1e4d2 16rpx, #f5e9d8 16rpx, #f5e9d8 32rpx);
+  color: var(--text-3);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 18rpx;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: var(--r-sm);
+  text-align: center;
+  padding: 4rpx;
+}
+
+/* Floating action */
+.fab {
+  position: fixed;
+  right: 32rpx;
+  bottom: 152rpx;
+  width: 96rpx; height: 96rpx;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 12rpx 32rpx rgba(232, 138, 78, 0.4);
+  z-index: 4;
+}
+
+/* Bottom action bar — sticky */
+.bottom-bar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  padding: 20rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  background: #fff;
+  border-top: 1rpx solid var(--line);
+  z-index: 10;
+}
+
+/* Page padding */
+.page-pad { padding: 24rpx; }
+
+/* Block separator */
+.sep { height: 12rpx; background: var(--bg-soft); }
+
+/* Toggle (switch substitute) */
+.toggle {
+  width: 64rpx; height: 36rpx; border-radius: 18rpx;
+  background: var(--bg-soft); position: relative;
+  flex-shrink: 0;
+}
+.toggle.on { background: var(--primary); }
+.toggle .knob {
+  position: absolute; top: 2rpx; left: 2rpx;
+  width: 32rpx; height: 32rpx; background: #fff; border-radius: 50%;
+  box-shadow: var(--sh-1);
+  transition: left 0.18s;
+}
+.toggle.on .knob { left: 30rpx; }

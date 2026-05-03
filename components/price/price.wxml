@@ -1,0 +1,3 @@
+<text class="price" style="font-size:{{size}}rpx;">
+  <text class="cn">¥</text><text>{{yuan}}</text><text class="fen">.{{fen}}</text>
+</text>

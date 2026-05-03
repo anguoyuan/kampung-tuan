@@ -1,0 +1,37 @@
+<scroll-view scroll-y class="page" style="height:100vh;padding:32rpx;padding-bottom:200rpx;">
+  <view class="card hero">
+    <view class="lbl">需付款</view>
+    <view class="amount num"><text class="cn">¥</text>176.00</view>
+    <view class="ono">订单号 TG20250501-014</view>
+    <view class="hr"></view>
+    <view class="hint">请通过微信转账给团长 <text class="b">张姐</text></view>
+    <view class="qr">
+      <view class="qr-grid">
+        <view wx:for="{{225}}" wx:key="*this" class="cell {{cells[index] ? 'on' : ''}}"></view>
+      </view>
+    </view>
+    <view class="qr-cap">长按识别二维码 · 或截图转账</view>
+  </view>
+
+  <view class="card steps">
+    <view class="h-block" style="margin-bottom:20rpx;"><text>付款步骤</text></view>
+    <view wx:for="{{steps}}" wx:key="i" class="row step">
+      <view class="circle">{{item.i}}</view>
+      <view class="flex-1">
+        <view class="t">{{item.t}}</view>
+        <view class="s">{{item.s}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="notice" style="margin-top:24rpx;">
+    <wx-icon name="bell" size="28" color="#6e5b30" />
+    <text>邻里互信，请如实标记。团长会在 1-2 小时内核对到账。</text>
+  </view>
+</scroll-view>
+
+<view class="bottom-bar">
+  <view class="btn btn-block {{paid ? 'btn-soft' : 'btn-primary'}}" bindtap="onTogglePaid">
+    {{paid ? '✓ 已标记付款（点击撤销）' : '我已付款'}}
+  </view>
+</view>

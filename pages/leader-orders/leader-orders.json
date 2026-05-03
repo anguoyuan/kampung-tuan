@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "潮汕牛肉系列",
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon",
+    "progress-bar": "/components/progress-bar/progress-bar",
+    "price": "/components/price/price"
+  }
+}

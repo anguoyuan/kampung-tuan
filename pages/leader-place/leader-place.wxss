@@ -1,0 +1,30 @@
+.head { padding: 28rpx; }
+.head .t { font-size: 28rpx; font-weight: 700; }
+.head .m { font-size: 22rpx; color: var(--text-3); margin-top: 4rpx; }
+.head .m .strong { color: var(--text-1); font-weight: 700; }
+
+.items-card { padding: 0; margin-top: 24rpx; }
+.card-head { padding: 24rpx 28rpx; border-bottom: 1rpx solid var(--line); }
+.item { padding: 24rpx; gap: 20rpx; }
+.thumb { width: 96rpx; height: 96rpx; }
+.i-n { font-size: 26rpx; font-weight: 500; }
+.i-s { font-size: 20rpx; color: var(--text-3); margin-top: 4rpx; }
+.i-q { font-size: 36rpx; font-weight: 700; color: var(--primary-deep); }
+.subtotal {
+  padding: 24rpx;
+  background: var(--bg-warm);
+}
+.subtotal .lbl { font-size: 24rpx; color: var(--text-2); }
+
+.vendor { padding: 28rpx; margin-top: 24rpx; }
+.row-i { padding: 8rpx 0; }
+.row-i .l { font-size: 24rpx; color: var(--text-2); }
+.row-i .v { font-size: 24rpx; font-weight: 500; }
+
+.profit {
+  padding: 28rpx; margin-top: 24rpx;
+  background: var(--bg-warm); box-shadow: none;
+}
+.profit .lbl { font-size: 22rpx; color: var(--text-2); }
+.profit .val { font-size: 40rpx; font-weight: 700; color: var(--primary-deep); margin-top: 4rpx; }
+.formula { text-align: right; font-size: 20rpx; color: var(--text-2); white-space: pre-line; }

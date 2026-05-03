@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "团长 · 张姐",
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "数据看板",
+  "usingComponents": {
+    "price": "/components/price/price"
+  }
+}

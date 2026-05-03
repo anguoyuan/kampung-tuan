@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "wx-icon": "/components/wx-icon/wx-icon"
+  }
+}

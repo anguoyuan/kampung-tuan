@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "甘榜团",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "logo": "/components/logo/logo",
+    "wx-icon": "/components/wx-icon/wx-icon",
+    "progress-bar": "/components/progress-bar/progress-bar",
+    "price": "/components/price/price",
+    "kampung-intro": "/components/kampung-intro/kampung-intro"
+  }
+}
