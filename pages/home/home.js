@@ -36,7 +36,9 @@ Page({
     const url = e.currentTarget.dataset.url;
     this.setData({ menuOpen: false });
     if (url === '/pages/home/home') return;
-    wx.navigateTo({ url });
+    const tabUrls = ['/pages/home/home', '/pages/orders/orders', '/pages/leader-profile/leader-profile'];
+    if (tabUrls.includes(url)) wx.switchTab({ url });
+    else wx.navigateTo({ url });
   },
   onFilter(e) {
     this.setData({ filter: e.currentTarget.dataset.f });

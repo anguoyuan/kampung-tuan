@@ -6,7 +6,7 @@ Page({
     ]
   },
   goHome() {
-    wx.redirectTo({ url: '/pages/home/home' });
+    wx.switchTab({ url: '/pages/home/home' });
   },
   goLeaderHome() {
     wx.navigateTo({ url: '/pages/leader-home/leader-home' });
